@@ -17,18 +17,19 @@ file that was published.
 
 | File | SHA-256 |
 |---|---|
+| `SleepUltrasound-0.1.1-android.apk` | `ad26b6ed3e55e110281e3e4387619e33f59f0b5ed38514dc01ef1ee6f2c9a732` |
 | `SleepUltrasound-0.1.0-android.apk` | `399816d8263d0dd1a06aed8faaf1072737a1aa0a40fd5b85a901a4474abffd13` |
 
 On Windows:
 
 ```powershell
-Get-FileHash .\SleepUltrasound-0.1.0-android.apk -Algorithm SHA256
+Get-FileHash .\SleepUltrasound-0.1.1-android.apk -Algorithm SHA256
 ```
 
 On macOS or Linux:
 
 ```sh
-shasum -a 256 SleepUltrasound-0.1.0-android.apk
+shasum -a 256 SleepUltrasound-0.1.1-android.apk
 ```
 
 ## Installing on Android
